@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Web Terminal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        /* CLI-like styling */
+        body {
+            background-color: #1e1e1e;
+            color: #c5c8c6;
+            font-family: "Courier New", monospace;
+            padding: 0;
+            margin: 0;
+        }
+
+        #terminal {
+            padding: 20px;
+            height: 90vh;
+            overflow-y: auto;
+            white-space: pre-wrap;
+        }
+
+        .input-line {
+            display: flex;
+            align-items: center;
+        }
+
+        .prompt {
+            color: #8abeb7;
+            margin-right: 5px;
+        }
+
+        input {
+            background: none;
+            border: none;
+            outline: none;
+            color: #f8f8f2;
+            width: 90%;
+            font-family: inherit;
+            font-size: 16px;
+        }
+
+        button {
+            display: none; /* hidden, we'll handle enter key */
+        }
+    </style>
+</head>
+<body>
+    <div id="terminal">
+        <div id="output"></div>
+        <div class="input-line">
+            <span class="prompt">$</span>
+            <input type="text" id="cmdInput" autofocus autocomplete="off" placeholder="Type command ...">
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

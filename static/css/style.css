@@ -1,0 +1,43 @@
+body {
+  background-color: #000;
+  color: #0f0;
+  font-family: monospace;
+  margin: 0;
+  padding: 10px;
+}
+
+#terminal {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  border: 2px solid #0f0;
+  border-radius: 8px;
+  background: #111;
+  height: 90vh;
+  overflow-y: auto;
+}
+
+#output {
+  white-space: pre-wrap;
+  margin-bottom: 10px;
+}
+
+#input-line {
+  display: flex;
+  align-items: center;
+}
+
+.prompt {
+  margin-right: 5px;
+  color: #0f0;
+}
+
+#command {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #0f0;
+  font-family: monospace;
+  font-size: 1em;
+  width: 100%;
+}
